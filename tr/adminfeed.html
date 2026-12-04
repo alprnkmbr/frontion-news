@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="robots" content="noindex, nofollow">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Türkçe Haber Akışı — Frontion News</title>
+    <title>Türkçe Haber Akışı — FRN Haber</title>
     <meta name="description" content="Türkçe haber akışı — güvenilir kaynaklardan jeopolitik başlıklar, sürekli güncellenir.">
-    <meta property="og:title" content="Türkçe Haber Akışı — Frontion News">
+    <meta property="og:title" content="Türkçe Haber Akışı — FRN Haber">
     <meta property="og:description" content="Türkçe haber akışı — güvenilir kaynaklardan jeopolitik başlıklar, sürekli güncellenir.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://frontion.news/tr/feed">
@@ -73,7 +73,10 @@ body {
 
 /* ---------- HEADER (Frontion kimliği) ---------- */
 .site-header { text-align: center; border-bottom: 3px solid var(--color-section-rule); padding: 1.3rem 1rem 0.9rem; }
-.site-header a.logo { font-family: var(--font-display); font-size: 2.3rem; font-weight: 700; color: var(--color-text); text-decoration: none; letter-spacing: -0.03em; display: inline-block; line-height: 1.1; }
+.site-header a.logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px; font-family: var(--font-display); font-size: 2.3rem; font-weight: 700; color: var(--color-text); text-decoration: none; letter-spacing: -0.03em; display: inline-block; line-height: 1.1; }
 .tagline { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--color-accent); margin-top: 0.4rem; font-weight: 600; }
 
 /* ---------- NAV ---------- */
@@ -169,14 +172,25 @@ html.dark-mode .status-strip { background: rgba(13,13,13,0.94); }
     .site-header a.logo { font-size: 1.95rem; }
     .card { padding: 1rem 0.85rem 1.15rem; }
 }
-</style>
+
+        .logo-mark {
+            width: 44px;
+            height: 44px;
+            border-radius: 6px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        @media (max-width: 640px) {
+            .logo-mark { width: 34px; height: 34px; }
+        }
+    </style>
 </head>
 <body>
 
 <div class="dark-toggle" id="darkToggle" onclick="toggleDark()" title="Toggle dark mode"><span id="darkIcon">&#9790;</span></div>
 
 <header class="site-header">
-    <a href="/tr" class="logo">Frontion News</a>
+    <a href="/tr" class="logo"><img src="/tr/frn-logo.png" alt="FRN Haber" class="logo-mark"><span>FRN Haber</span></a>
     <div class="tagline">Türkiye ve Dünya'dan Haberler</div>
 </header>
 

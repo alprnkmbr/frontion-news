@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Ekonomi Brief — Frontion News</title>
+    <title>Ekonomi Brief — FRN Haber</title>
     <meta name="description" content="Türkiye ekonomisi, piyasalar ve makro veriler brifingi.">
-    <meta property="og:title" content="Türkiye Ekonomi Brief — Frontion News">
+    <meta property="og:title" content="Türkiye Ekonomi Brief — FRN Haber">
     <meta property="og:description" content="Türkiye ekonomisi, piyasalar ve makro veriler brifingi.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://frontion.news/tr/ekonomi">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Türkiye Ekonomi Brief — Frontion News">
+    <meta name="twitter:title" content="Türkiye Ekonomi Brief — FRN Haber">
     <meta name="twitter:description" content="Türkiye ekonomisi, piyasalar ve makro veriler brifingi.">
     <link rel="canonical" href="https://frontion.news/tr/ekonomi">
     <script type="application/ld+json">
@@ -103,7 +103,10 @@ html.dark-mode .status-bar-bg { background: #0d0d0d; }
 /* HEADER */
 .site-header { padding: 0; text-align: center; border-bottom: 3px solid var(--color-section-rule); }
 .header-inner { max-width: var(--max-width); margin: 0 auto; padding: 1rem 1.5rem 0.6rem; }
-.logo { font-family: var(--font-display); font-size: 2.6rem; font-weight: 700; color: var(--color-text); text-decoration: none; letter-spacing: -0.03em; line-height: 1.1; }
+.logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px; font-family: var(--font-display); font-size: 2.6rem; font-weight: 700; color: var(--color-text); text-decoration: none; letter-spacing: -0.03em; line-height: 1.1; }
 .tagline { font-size: 0.78rem; color: var(--color-text-tertiary); letter-spacing: 0.18em; text-transform: uppercase; margin-top: 0.35rem; line-height: 1.5; }
 .tagline-line { display: block; }
 .tagline-mobile1, .tagline-mobile2 { display: none; }
@@ -265,6 +268,17 @@ html.dark-mode .read-settings-panel { box-shadow: 0 4px 20px rgba(0,0,0,0.5); }
 .dark-toggle:active { transform: scale(0.9); }
 .dark-toggle:hover { border-color: var(--color-text-secondary); }
 html.dark-mode .dark-toggle { background: var(--color-bg); }
+    
+        .logo-mark {
+            width: 44px;
+            height: 44px;
+            border-radius: 6px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        @media (max-width: 640px) {
+            .logo-mark { width: 34px; height: 34px; }
+        }
     </style>
 </head>
 <body>
@@ -288,7 +302,7 @@ html.dark-mode .dark-toggle { background: var(--color-bg); }
     </div>
     <header class="site-header">
         <div class="header-inner">
-            <a href="/tr" class="logo">Frontion News</a>
+            <a href="/tr" class="logo"><img src="/tr/frn-logo.png" alt="FRN Haber" class="logo-mark"><span>FRN Haber</span></a>
             <div class="tagline">
                 <span class="tagline-line tagline-desktop">EKONOMİ</span>
                 <span class="tagline-line tagline-mobile1">EKONOMİ</span>
