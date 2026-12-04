@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "title": "Inference Startup Baseten Raises $3B at $30B Valuation, Warren Calls for Criminal Probe of Jensen Huang, and US Banks Caught Sharing SSNs With Reddit and X",
+  "subhead": "AI inference startup Baseten doubled its valuation to $30 billion with a $3 billion round, Senator Elizabeth Warren called for a Justice Department referral of Nvidia CEO Jensen Huang, and researchers caught US banks sharing applicants' Social Security numbers with Reddit and X.",
+  "sections": [
+    {
+      "heading": "AI Inference Startup Baseten Raises $3B at $30B Valuation",
+      "body": "<p>AI inference startup <strong>Baseten</strong> raised <strong>$3 billion</strong> at a <strong>$30 billion valuation</strong> — more than doubling its valuation just six months after its previous mega-round, TechCrunch reports. Separately, mutual fund giant <strong>T. Rowe Price</strong> raised <strong>$880 million</strong> to invest in late-stage private tech companies such as Anthropic and Databricks ahead of public listings.</p><p>Baseten's $30 billion valuation underscores that investor capital is pouring into AI inference infrastructure — the layer that runs models in production — at the same scale previously reserved for foundation-model labs. The scale of the financing underscores how investor focus is shifting toward specialized inference infrastructure capable of serving production AI workloads at lower latency and cost.</p>",
+      "whyItMatters": "Baseten's $3 billion raise at a $30 billion valuation confirms that production AI inference has become one of tech's highest-valued infrastructure layers."
+    },
+    {
+      "heading": "Warren Calls for Criminal Referral of Jensen Huang as Trump Backs Probe",
+      "body": "<p>Bipartisan senators challenged <strong>Nvidia</strong> CEO <strong>Jensen Huang's</strong> credibility during a tense Senate hearing on China chip smuggling and his affair with a former Megaspeed executive, TechCrunch reports. Senator <strong>Elizabeth Warren</strong> said Huang lied to Congress and should be referred to the Justice Department for possible criminal prosecution, while President <strong>Donald Trump</strong> signaled support for a strong, tough, and concise congressional investigation into Nvidia.</p><p>Losing unconditional political cover from the White House while facing bipartisan Senate skepticism sharply raises legal and governance risks for Nvidia's leadership at a pivotal moment for US AI export policy.</p>",
+      "whyItMatters": "Bipartisan Senate criticism and Trump's backing of a probe leave Nvidia's CEO exposed to unprecedented legal and political scrutiny."
+    },
+    {
+      "heading": "US Banks Caught Sharing Social Security Numbers With Reddit and X",
+      "body": "<p>Researchers discovered that <strong>US banks</strong> were sharing the <strong>Social Security numbers</strong> and personal information of bank account applicants with advertising giants including <strong>Reddit</strong> and <strong>X</strong> via embedded tracking code, TechCrunch reports. At least one bank removed the offending data-collecting code after the findings were disclosed.</p><p>The breach highlights how routine third-party ad-tracking pixels deployed on financial onboarding portals can silently exfiltrate highly sensitive consumer identity data, exposing banks to severe regulatory and class-action liability. Privacy advocates and financial regulators are expected to scrutinize third-party analytics integrations across consumer banking portals in light of the findings.</p>",
+      "whyItMatters": "Leaking Social Security numbers to ad networks via web trackers exposes major privacy lapses inside US retail banking infrastructure."
+    },
+    {
+      "heading": "Tesla and SpaceX Merger Talks Stall as Amazon Tightens AI Toy Rules",
+      "body": "<p><strong>Tesla</strong> Board Chair <strong>Robyn Denholm</strong> said Tesla and <strong>SpaceX</strong> are not close to reaching a merger deal and cannot guarantee one will happen, TechCrunch reports. In consumer AI safety, <strong>Amazon</strong> tightened its rules to require pre-approval and content filtering for chatbot-powered toys after AI toys were found teaching children about knives and sex, Ars Technica reports.</p><p>While Musk's corporate consolidation remains uncertain, Amazon's crackdown on unsafe AI toys illustrates how quickly consumer platforms are being forced to police generative AI embedded in physical children's products. Retailers and hardware makers alike are adjusting compliance workflows as generative AI features become more common in connected consumer products aimed at younger users.</p>",
+      "whyItMatters": "Amazon's pre-approval mandate for AI toys sets a strict retail safety precedent as generative AI moves into children's hardware."
+    },
+    {
+      "heading": "NSA Outlines Six-Step Post-Quantum Plan as Vibe-Coding Platforms Add Ads",
+      "body": "<p>The <strong>NSA</strong> published six concrete steps for organizations to prepare for <strong>post-quantum cryptography</strong>, emphasizing that securing today's systems is essential against future quantum decryption, Ars Technica reports. Meanwhile, TechCrunch reports that vibe-coding startups <strong>Emergent</strong> and <strong>Replit</strong> are integrating Google Ads into their AI coding platforms to help users acquire customers, raising fresh concerns over automated spam.</p><p>From federal cryptographic standards to ad-monetized AI coding tools, the tech sector is simultaneously grappling with long-term national security hardening and short-term commercial monetization pressures. Across the broader technology sector, these developments highlight how capital allocation and regulatory scrutiny are simultaneously reshaping product roadmaps.</p>",
+      "whyItMatters": "The NSA's six-step quantum roadmap formalizes enterprise migration priorities while AI coding platforms test new ad-driven growth models."
+    }
+  ],
+  "bottomLine": "Baseten's $30 billion valuation and T. Rowe Price's $880 million late-stage fund confirm relentless private capital inflows into AI, even as Jensen Huang faces calls for criminal referral in the Senate and US banks are caught leaking Social Security numbers to ad networks. Across infrastructure, privacy, and consumer AI safety, regulatory accountability is catching up with rapid deployment.",
+  "sources": "TechCrunch, Ars Technica"
+}
