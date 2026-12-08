@@ -381,7 +381,7 @@ function loadBrief(dateSlug) {
           html += '<div class="bottom-line"><div class="bottom-line-kicker">Bottom Line</div><div class="bottom-line-body"><p>' + brief.bottomLine + '</p></div></div>';
         }
         if (brief.sources) {
-          html += '<div style="margin-top:1rem;padding-top:0.75rem;border-top:1px solid var(--color-border-light);"><div style="font-family:var(--font-body);font-size:0.72rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--color-text-tertiary);margin-bottom:0.5rem;">Sources</div><div style="font-family:var(--font-serif);font-size:0.85rem;line-height:1.6;color:var(--color-text-tertiary);">' + brief.sources + '</div></div>';
+          html += '<div style="margin-top:1rem;padding-top:0.75rem;border-top:1px solid var(--color-border-light);"><div style="font-family:var(--font-body);font-size:0.72rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--color-text-tertiary);margin-bottom:0.5rem;">Sources</div><div style="font-family:var(--font-serif);font-size:0.85rem;line-height:1.6;color:var(--color-text-tertiary);">' + (Array.isArray(brief.sources) ? brief.sources.map(function(s){ return typeof s === 'string' ? s : (s.url ? '<a href="' + s.url + '" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">' + (s.name || s.url) + '</a>' : (s.name || '')); }).filter(Boolean).join(', ') : brief.sources) + '</div></div>';
         }
         
         requestAnimationFrame(function() {
