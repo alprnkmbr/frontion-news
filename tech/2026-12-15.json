@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-15",
+  "title": "Oracle Immediately Resells Microsoft's Abandoned GPUs, Perplexity Hits $35B Valuation, and Kodiak Launches Driverless Freight",
+  "subhead": "Enterprise AI capital surges into databases, search, and nuclear power for data centers while autonomous trucks hit public Texas highways and Windows security risks persist.",
+  "bottomLine": "Despite public skepticism over AI capital spending, demand for raw compute, agent-ready data infrastructure, and dedicated power remains intense. Oracle's rapid resale of vacated Microsoft GPUs, multi-billion-dollar valuations for Perplexity and ClickHouse, and Antares Nuclear's $935 million surge show capital concentrating around real commercial bottlenecks, while driverless freight and persistent Windows vulnerabilities test operational readiness.",
+  "sections": [
+    {
+      "heading": "Oracle Immediately Resells Microsoft's Vacated GPUs and Claims Full Funding Through 2030",
+      "body": "<p><strong>Oracle</strong> confirmed on Monday that <strong>Microsoft</strong> wound down a large cloud contract, but stated it immediately resold the abandoned GPU capacity to other buyers at a profit, according to TechCrunch. Pushing back against skeptics of AI infrastructure spending, Oracle also declared its data-center build-out is <strong>fully funded through 2030</strong>.</p><p>Still, TechCrunch noted that Oracle's remaining performance obligations highlight the ongoing timing gap between heavy upfront capital expenditures and realized cloud revenue. The rapid reallocation of Microsoft's vacated chips demonstrates that frontier compute scarcity remains tight even as hyperscalers reshuffle multi-year cloud commitments.</p>",
+      "whyItMatters": "Instantly reselling vacated Microsoft GPUs shows that enterprise demand for AI compute still outstrips available data-center capacity despite Wall Street spending jitters.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+        }
+      ]
+    },
+    {
+      "heading": "Perplexity Reaches $35B Valuation With Nvidia Backing as ClickHouse Hits $25B",
+      "body": "<p>Enterprise AI valuations surged again as <strong>Perplexity</strong> raised fresh capital at a <strong>$35 billion valuation</strong> with participation from <strong>Nvidia</strong>, validating its pivot toward enterprise AI search and workflows, according to TechCrunch. In a parallel milestone for AI data infrastructure, database startup <strong>ClickHouse</strong> raised <strong>$500 million</strong> from Goldman Sachs at a <strong>$25 billion valuation</strong>, jumping from $15 billion in roughly a year.</p><p>Both mega-rounds point to where institutional investors see durable AI revenue: enterprise search interfaces and high-speed databases tailored for autonomous software agents. Rather than funding generic consumer chatbots, late-stage capital is concentrating in platforms embedded directly inside corporate data stacks.</p>",
+      "whyItMatters": "Back-to-back $35B and $25B valuations for Perplexity and ClickHouse confirm that enterprise AI workflows and agent databases are capturing the bulk of late-stage tech capital.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+        }
+      ]
+    },
+    {
+      "heading": "Kodiak AI Begins Commercial Driverless Trucking on Public Texas Highways",
+      "body": "<p>Autonomous freight developer <strong>Kodiak AI</strong> has moved into <strong>commercial driverless trucking</strong> on public highways, operating a heavy rig carrying goods daily for <strong>Ikea</strong> along a stretch of highway in <strong>Texas</strong> with no human safety operator behind the wheel, according to TechCrunch.</p><p>Removing the human safety driver on a live commercial retail route marks a major operational milestone for autonomous logistics after years of supervised highway pilots. If safety and uptime metrics hold across daily freight runs, driverless long-haul corridors in Sun Belt states could begin reshaping regional trucking economics.</p>",
+      "whyItMatters": "Daily driverless freight runs for Ikea on public Texas highways signal that autonomous heavy trucking is transitioning from supervised testing to commercial operations.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+        }
+      ]
+    },
+    {
+      "heading": "OpenAI Unveils Skydive Voice Computer Control as Apple Delays Siri Features",
+      "body": "<p><strong>OpenAI</strong> introduced <strong>Skydive</strong>, a high-speed voice-controlled computer-use tool that allows users to operate their computers directly by speaking to OpenAI's models, according to TechCrunch. The launch pushes conversational AI further into direct operating-system execution rather than passive text generation.</p><p>By contrast, <strong>Apple</strong> confirmed that its upcoming <strong>Siri Recap</strong> and <strong>Live Rewind</strong> features will not ship with its latest software update, saying it continues to refine Audio Intelligence tools while rolling out other Siri AI updates across devices. The split highlights the intensifying race to turn voice assistants into reliable system-wide agents.</p>",
+      "whyItMatters": "OpenAI's voice-driven computer control raises competitive pressure on Apple as delays to flagship Siri features widen the gap in agentic user interfaces.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        }
+      ]
+    },
+    {
+      "heading": "Antares Nuclear Raises $935M for Military SMRs as Windows NemesIIS Attacks Persist",
+      "body": "<p>Nuclear fission startup <strong>Antares Nuclear</strong> announced a <strong>$465 million Series D</strong>, bringing its total fundraising to <strong>$935 million</strong> in less than five months as AI power demand accelerates, according to TechCrunch. The capital will support Antares's plans to build <strong>small modular reactors (SMRs)</strong> initially tailored for the U.S. military.</p><p>In cybersecurity, Ars Technica warned that one of the most critical <strong>Windows vulnerabilities</strong> ever recorded—tracked under the <strong>NemesIIS</strong> fallout—continues to be hammered by attackers, while <strong>SpaceX</strong> set its next Starship flight for Sunday with a tweak to shut main engines down one second earlier to improve booster catches. Together, the stories underscore rapid advances in energy and launch hardware alongside persistent enterprise software risk.</p>",
+      "whyItMatters": "Nearly $1 billion in five months for military-focused microreactors shows how AI and defense power needs are rapidly commercializing next-generation nuclear startups.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+    }
+  ]
+}
